@@ -1,1 +1,3 @@
 this is one.txt file
+
+Another file added to the folder and commit it.
